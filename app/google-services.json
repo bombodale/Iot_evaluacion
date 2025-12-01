@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "742859407787",
+    "project_id": "projecto-410e1",
+    "storage_bucket": "projecto-410e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:742859407787:android:92240204c3a54b403312ee",
+        "android_client_info": {
+          "package_name": "com.example.evaluacion_iot.v2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6JvbOvpLrQ6oAmRepjMRe36SaSrFn9U4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
